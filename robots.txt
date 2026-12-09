@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://idn.score808.my.id/sitemap.xml
