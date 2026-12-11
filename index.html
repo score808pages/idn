@@ -1541,7 +1541,7 @@ border-radius:10px;
 <div class='tabs-container'>
 
   <!-- LIVE -->
-  <button class='tab-button'
+  <button class='tab-button active'
           onclick="setTab(this, 'semua')">
 
     <span class='tab-live-dot'></span>
@@ -1574,7 +1574,7 @@ border-radius:10px;
   </button>
 
   <!-- HIGHLIGHTS -->
-  <button class='tab-button active'
+  <button class='tab-button'
           onclick="setTab(this, 'live')">
 
     <svg viewBox="0 0 24 24" fill="none"
@@ -1593,12 +1593,12 @@ border-radius:10px;
   <!-- Konten news -->
 <iframe loading="lazy" id='score808frame' title='score808' scrolling='no' src='https://official.tigoals.my.id/p/live-score-today.html' style='width: 100%; border: none;'></iframe>
 </div>
-<div class='tab-content' id='semua' style='display: none;'>
+<div class='tab-content' id='semua'>
   
 <div id="live-matches" class="livecard-container">Loading matches...</div>
   <!-- Konten Semua -->
 </div>
-<div class="tab-content" id="live">
+<div class="tab-content" id="live" style='display: none;'>
 
   <section
     id="highlight-container"
